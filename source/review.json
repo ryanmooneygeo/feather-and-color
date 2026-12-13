@@ -1,0 +1,1099 @@
+[
+  {
+    "name": "Great Egret",
+    "latin": "Ardea alba",
+    "parts": [
+      [
+        "Legs",
+        "Black"
+      ],
+      [
+        "Plumage",
+        "White"
+      ],
+      [
+        "Bill",
+        "Amber"
+      ]
+    ],
+    "pal": {
+      "Black": "232323",
+      "White": "fffdfb",
+      "Amber": "efb533"
+    },
+    "id": 8,
+    "svg": null,
+    "slug": "Great_Egret",
+    "spell": "EGRET",
+    "q": "Which color did you use for this part? Bill",
+    "ans": [
+      "Amber",
+      "Black",
+      "White"
+    ],
+    "fact": "Field mark to remember · Bill (amber). Look for legs as a second clue.",
+    "extra": "",
+    "rank": "Guided",
+    "file": "review/Great_Egret.svg"
+  },
+  {
+    "name": "Snowy Egret",
+    "latin": "Egretta thula",
+    "parts": [
+      [
+        "Bill and legs",
+        "Black"
+      ],
+      [
+        "Plumage",
+        "White"
+      ],
+      [
+        "Feet and lores",
+        "Yellow"
+      ]
+    ],
+    "pal": {
+      "Black": "262526",
+      "White": "fffdfb",
+      "Yellow": "fbd31b"
+    },
+    "id": 20,
+    "svg": null,
+    "slug": "Snowy_Egret",
+    "spell": "EGRET",
+    "q": "Which color did you use for this part? Feet and lores",
+    "ans": [
+      "Yellow",
+      "Black",
+      "White"
+    ],
+    "fact": "Field mark to remember · Feet and lores (yellow). Look for bill and legs as a second clue.",
+    "extra": "",
+    "rank": "Guided",
+    "file": "review/Snowy_Egret.svg"
+  },
+  {
+    "name": "Western Cattle Egret",
+    "latin": "Ardea ibis",
+    "parts": [
+      [
+        "Plumage",
+        "White"
+      ],
+      [
+        "Breeding plumes",
+        "Apricot"
+      ],
+      [
+        "Bill and legs",
+        "Ochre"
+      ]
+    ],
+    "pal": {
+      "White": "fffdfb",
+      "Apricot": "f6c696",
+      "Ochre": "d8a148"
+    },
+    "id": 26,
+    "svg": null,
+    "slug": "Western_Cattle_Egret",
+    "spell": "EGRET",
+    "q": "Which color did you use for this part? Breeding plumes",
+    "ans": [
+      "Apricot",
+      "White",
+      "Ochre"
+    ],
+    "fact": "Field mark to remember · Breeding plumes (apricot). Look for bill and legs as a second clue.",
+    "extra": "",
+    "rank": "Guided",
+    "file": "review/Western_Cattle_Egret.svg"
+  },
+  {
+    "name": "Black-necked Stilt",
+    "latin": "Himantopus mexicanus",
+    "parts": [
+      [
+        "Cap and back",
+        "Black"
+      ],
+      [
+        "Underparts",
+        "White"
+      ],
+      [
+        "Legs",
+        "Pink"
+      ]
+    ],
+    "pal": {
+      "Black": "252528",
+      "White": "fffdfa",
+      "Pink": "f4778d"
+    },
+    "id": 22,
+    "svg": null,
+    "slug": "Black-necked_Stilt",
+    "spell": "STILT",
+    "q": "Which color did you use for this part? Legs",
+    "ans": [
+      "Pink",
+      "Black",
+      "White"
+    ],
+    "fact": "Field mark to remember · Legs (pink). Look for cap and back as a second clue.",
+    "extra": "",
+    "rank": "Guided",
+    "file": "review/Black-necked_Stilt.svg"
+  },
+  {
+    "name": "Red-winged Blackbird",
+    "latin": "Agelaius phoeniceus",
+    "parts": [
+      [
+        "Plumage",
+        "Black"
+      ],
+      [
+        "Shoulder",
+        "Red"
+      ],
+      [
+        "Wing band",
+        "Gold"
+      ]
+    ],
+    "pal": {
+      "Black": "1e1d21",
+      "Red": "f21d0d",
+      "Gold": "ffb708"
+    },
+    "id": 3,
+    "svg": null,
+    "slug": "Red-winged_Blackbird",
+    "spell": "BLACKBIRD",
+    "q": "Which color did you use for this part? Shoulder",
+    "ans": [
+      "Red",
+      "Black",
+      "Gold"
+    ],
+    "fact": "Field mark to remember · Shoulder (red). Look for wing band as a second clue.",
+    "extra": "",
+    "rank": "Guided",
+    "file": "review/Red-winged_Blackbird.svg"
+  },
+  {
+    "name": "Northern Cardinal",
+    "latin": "Cardinalis cardinalis",
+    "parts": [
+      [
+        "Body",
+        "Red"
+      ],
+      [
+        "Wing and tail",
+        "Crimson"
+      ],
+      [
+        "Mask",
+        "Black"
+      ],
+      [
+        "Bill",
+        "Orange"
+      ]
+    ],
+    "pal": {
+      "Red": "ee3018",
+      "Crimson": "b22a20",
+      "Black": "211d1b",
+      "Orange": "ff8018"
+    },
+    "id": 17,
+    "svg": null,
+    "slug": "Northern_Cardinal",
+    "spell": "CARDINAL",
+    "q": "Which color did you use for this part? Mask",
+    "ans": [
+      "Black",
+      "Red",
+      "Crimson"
+    ],
+    "fact": "Field mark to remember · Mask (black). Look for bill as a second clue.",
+    "extra": "",
+    "rank": "Easy",
+    "file": "review/Northern_Cardinal.svg"
+  },
+  {
+    "name": "American Avocet",
+    "latin": "Recurvirostra americana",
+    "parts": [
+      [
+        "Head and neck",
+        "Cinnamon"
+      ],
+      [
+        "Wing bands",
+        "Black"
+      ],
+      [
+        "Breast and wing",
+        "White"
+      ],
+      [
+        "Legs",
+        "Gray"
+      ]
+    ],
+    "pal": {
+      "Cinnamon": "e5a46b",
+      "Black": "211e1d",
+      "White": "fffdfb",
+      "Gray": "97a4ab"
+    },
+    "id": 13,
+    "svg": null,
+    "slug": "American_Avocet",
+    "spell": "AVOCET",
+    "q": "Which color did you use for this part? Head and neck",
+    "ans": [
+      "Cinnamon",
+      "Black",
+      "White"
+    ],
+    "fact": "Field mark to remember · Head and neck (cinnamon). Look for wing bands as a second clue.",
+    "extra": "",
+    "rank": "Easy",
+    "file": "review/American_Avocet.svg"
+  },
+  {
+    "name": "Acorn Woodpecker",
+    "latin": "Melanerpes formicivorus",
+    "parts": [
+      [
+        "Back and bib",
+        "Black"
+      ],
+      [
+        "Forehead and belly",
+        "White"
+      ],
+      [
+        "Throat",
+        "Cream"
+      ],
+      [
+        "Cap",
+        "Red"
+      ]
+    ],
+    "pal": {
+      "Black": "212123",
+      "White": "fffdfb",
+      "Cream": "faeca9",
+      "Red": "e51d22"
+    },
+    "id": 4,
+    "svg": null,
+    "slug": "Acorn_Woodpecker",
+    "spell": "WOODPECKER",
+    "q": "Which color did you use for this part? Cap",
+    "ans": [
+      "Red",
+      "Black",
+      "White"
+    ],
+    "fact": "Field mark to remember · Cap (red). Look for back and bib as a second clue.",
+    "extra": "",
+    "rank": "Easy",
+    "file": "review/Acorn_Woodpecker.svg"
+  },
+  {
+    "name": "American Goldfinch",
+    "latin": "Spinus tristis",
+    "parts": [
+      [
+        "Body",
+        "Yellow"
+      ],
+      [
+        "Cap and wings",
+        "Black"
+      ],
+      [
+        "Wing bars",
+        "White"
+      ],
+      [
+        "Bill",
+        "Amber"
+      ]
+    ],
+    "pal": {
+      "Yellow": "ffeb19",
+      "Black": "201f21",
+      "White": "fffdfb",
+      "Amber": "ed9636"
+    },
+    "id": 2,
+    "svg": null,
+    "slug": "American_Goldfinch",
+    "spell": "GOLDFINCH",
+    "q": "Which color did you use for this part? Body",
+    "ans": [
+      "Yellow",
+      "Black",
+      "White"
+    ],
+    "fact": "Field mark to remember · Body (yellow). Look for cap and wings as a second clue.",
+    "extra": "",
+    "rank": "Easy",
+    "file": "review/American_Goldfinch.svg"
+  },
+  {
+    "name": "Killdeer",
+    "latin": "Charadrius vociferus",
+    "parts": [
+      [
+        "Back and wings",
+        "Brown"
+      ],
+      [
+        "Breast bands",
+        "Black"
+      ],
+      [
+        "Breast and face",
+        "White"
+      ],
+      [
+        "Legs",
+        "Ochre"
+      ]
+    ],
+    "pal": {
+      "Brown": "87664a",
+      "Black": "292321",
+      "White": "f8f5ef",
+      "Ochre": "c5994a"
+    },
+    "id": 35,
+    "svg": null,
+    "slug": "Killdeer",
+    "spell": "KILLDEER",
+    "q": "Which color did you use for this part? Breast bands",
+    "ans": [
+      "Black",
+      "Brown",
+      "White"
+    ],
+    "fact": "Field mark to remember · Breast bands (black). Look for breast and face as a second clue.",
+    "extra": "",
+    "rank": "Easy",
+    "file": "review/Killdeer.svg"
+  },
+  {
+    "name": "Hooded Merganser",
+    "latin": "Lophodytes cucullatus",
+    "parts": [
+      [
+        "Head and back",
+        "Black"
+      ],
+      [
+        "Crest and breast",
+        "White"
+      ],
+      [
+        "Flank",
+        "Chestnut"
+      ]
+    ],
+    "pal": {
+      "Black": "1d1c1e",
+      "White": "fffdfb",
+      "Chestnut": "b66d40"
+    },
+    "id": 25,
+    "svg": null,
+    "slug": "Hooded_Merganser",
+    "spell": "MERGANSER",
+    "q": "Which color did you use for this part? Flank",
+    "ans": [
+      "Chestnut",
+      "Black",
+      "White"
+    ],
+    "fact": "Field mark to remember · Flank (chestnut). Look for head and back as a second clue.",
+    "extra": "",
+    "rank": "Easy",
+    "file": "review/Hooded_Merganser.svg"
+  },
+  {
+    "name": "Spotted Towhee",
+    "latin": "Pipilo maculatus",
+    "parts": [
+      [
+        "Head and wings",
+        "Black"
+      ],
+      [
+        "Spots and belly",
+        "White"
+      ],
+      [
+        "Flank",
+        "Rust"
+      ]
+    ],
+    "pal": {
+      "Black": "222123",
+      "White": "fffdfa",
+      "Rust": "e98d3f"
+    },
+    "id": 40,
+    "svg": null,
+    "slug": "Spotted_Towhee",
+    "spell": "TOWHEE",
+    "q": "Which color did you use for this part? Flank",
+    "ans": [
+      "Rust",
+      "Black",
+      "White"
+    ],
+    "fact": "Field mark to remember · Flank (rust). Look for head and wings as a second clue.",
+    "extra": "",
+    "rank": "Easy",
+    "file": "review/Spotted_Towhee.svg"
+  },
+  {
+    "name": "Black-headed Grosbeak",
+    "latin": "Pheucticus melanocephalus",
+    "parts": [
+      [
+        "Head and wings",
+        "Black"
+      ],
+      [
+        "Breast",
+        "Orange"
+      ],
+      [
+        "Belly",
+        "Yellow"
+      ],
+      [
+        "Wing patches",
+        "White"
+      ]
+    ],
+    "pal": {
+      "Black": "201e1f",
+      "Orange": "e48a16",
+      "Yellow": "f7ce32",
+      "White": "fffdfa"
+    },
+    "id": 36,
+    "svg": null,
+    "slug": "Black-headed_Grosbeak",
+    "spell": "GROSBEAK",
+    "q": "Which color did you use for this part? Breast",
+    "ans": [
+      "Orange",
+      "Black",
+      "Yellow"
+    ],
+    "fact": "Field mark to remember · Breast (orange). Look for belly as a second clue.",
+    "extra": "Teal",
+    "rank": "Intermediate",
+    "file": "review/Black-headed_Grosbeak.svg"
+  },
+  {
+    "name": "Western Bluebird",
+    "latin": "Sialia mexicana",
+    "parts": [
+      [
+        "Head and back",
+        "Blue"
+      ],
+      [
+        "Wing and tail",
+        "Cobalt"
+      ],
+      [
+        "Breast",
+        "Rust"
+      ],
+      [
+        "Belly",
+        "Pearl"
+      ]
+    ],
+    "pal": {
+      "Blue": "326dd8",
+      "Cobalt": "214b9b",
+      "Rust": "a4542f",
+      "Pearl": "e2ded8"
+    },
+    "id": 5,
+    "svg": null,
+    "slug": "Western_Bluebird",
+    "spell": "BLUEBIRD",
+    "q": "Which color did you use for this part? Breast",
+    "ans": [
+      "Rust",
+      "Blue",
+      "Cobalt"
+    ],
+    "fact": "Field mark to remember · Breast (rust). Look for belly as a second clue.",
+    "extra": "Teal",
+    "rank": "Intermediate",
+    "file": "review/Western_Bluebird.svg"
+  },
+  {
+    "name": "Steller’s Jay",
+    "latin": "Cyanocitta stelleri",
+    "parts": [
+      [
+        "Crest and chest",
+        "Charcoal"
+      ],
+      [
+        "Wings and tail",
+        "Blue"
+      ],
+      [
+        "Back and flank",
+        "Navy"
+      ]
+    ],
+    "pal": {
+      "Charcoal": "302e30",
+      "Blue": "1686e4",
+      "Navy": "1d588b"
+    },
+    "id": 11,
+    "svg": null,
+    "slug": "Stellers_Jay",
+    "spell": "JAY",
+    "q": "Which color did you use for this part? Crest and chest",
+    "ans": [
+      "Charcoal",
+      "Blue",
+      "Navy"
+    ],
+    "fact": "Field mark to remember · Crest and chest (charcoal). Look for wings and tail as a second clue.",
+    "extra": "Teal",
+    "rank": "Intermediate",
+    "file": "review/Stellers_Jay.svg"
+  },
+  {
+    "name": "California Scrub-Jay",
+    "latin": "Aphelocoma californica",
+    "parts": [
+      [
+        "Wings and tail",
+        "Blue"
+      ],
+      [
+        "Back",
+        "Gray"
+      ],
+      [
+        "Throat and belly",
+        "White"
+      ],
+      [
+        "Mask",
+        "Charcoal"
+      ]
+    ],
+    "pal": {
+      "Blue": "126abe",
+      "Gray": "aaa4a0",
+      "White": "f5f2ef",
+      "Charcoal": "242d35"
+    },
+    "id": 14,
+    "svg": null,
+    "slug": "California_Scrub-Jay",
+    "spell": "SCRUB-JAY",
+    "q": "Which color did you use for this part? Wings and tail",
+    "ans": [
+      "Blue",
+      "Gray",
+      "White"
+    ],
+    "fact": "Field mark to remember · Wings and tail (blue). Look for back as a second clue.",
+    "extra": "Teal",
+    "rank": "Intermediate",
+    "file": "review/California_Scrub-Jay.svg"
+  },
+  {
+    "name": "Belted Kingfisher",
+    "latin": "Megaceryle alcyon",
+    "parts": [
+      [
+        "Crest and wings",
+        "Slate"
+      ],
+      [
+        "Collar and belly",
+        "White"
+      ],
+      [
+        "Breast band",
+        "Rust"
+      ],
+      [
+        "Bill",
+        "Black"
+      ]
+    ],
+    "pal": {
+      "Slate": "515e72",
+      "White": "fdfbf8",
+      "Rust": "ad542a",
+      "Black": "1b1a1c"
+    },
+    "id": 9,
+    "svg": null,
+    "slug": "Belted_Kingfisher",
+    "spell": "KINGFISHER",
+    "q": "Which color did you use for this part? Breast band",
+    "ans": [
+      "Rust",
+      "Slate",
+      "White"
+    ],
+    "fact": "Field mark to remember · Breast band (rust). Look for bill as a second clue.",
+    "extra": "Teal",
+    "rank": "Intermediate",
+    "file": "review/Belted_Kingfisher.svg"
+  },
+  {
+    "name": "Red-breasted Nuthatch",
+    "latin": "Sitta canadensis",
+    "parts": [
+      [
+        "Cap and stripe",
+        "Black"
+      ],
+      [
+        "Face",
+        "White"
+      ],
+      [
+        "Back",
+        "Slate"
+      ],
+      [
+        "Breast",
+        "Orange"
+      ]
+    ],
+    "pal": {
+      "Black": "151414",
+      "White": "fffdf8",
+      "Slate": "64728d",
+      "Orange": "e9912b"
+    },
+    "id": 12,
+    "svg": null,
+    "slug": "Red-breasted_Nuthatch",
+    "spell": "NUTHATCH",
+    "q": "Which color did you use for this part? Breast",
+    "ans": [
+      "Orange",
+      "Black",
+      "White"
+    ],
+    "fact": "Field mark to remember · Breast (orange). Look for cap and stripe as a second clue.",
+    "extra": "Teal",
+    "rank": "Intermediate",
+    "file": "review/Red-breasted_Nuthatch.svg"
+  },
+  {
+    "name": "Western Meadowlark",
+    "latin": "Sturnella neglecta",
+    "parts": [
+      [
+        "Breast and brow",
+        "Yellow"
+      ],
+      [
+        "Breast V",
+        "Black"
+      ],
+      [
+        "Wing and back",
+        "Buff"
+      ],
+      [
+        "Streaks",
+        "Brown"
+      ],
+      [
+        "Flank and face",
+        "Cream"
+      ]
+    ],
+    "pal": {
+      "Yellow": "ffdf00",
+      "Black": "262120",
+      "Buff": "d0ac81",
+      "Brown": "60432c",
+      "Cream": "f3e9d1"
+    },
+    "id": 38,
+    "svg": null,
+    "slug": "Western_Meadowlark",
+    "spell": "MEADOWLARK",
+    "q": "Which color did you use for this part? Breast and brow",
+    "ans": [
+      "Yellow",
+      "Black",
+      "Buff"
+    ],
+    "fact": "Field mark to remember · Breast and brow (yellow). Look for breast v as a second clue.",
+    "extra": "Teal",
+    "rank": "Advanced",
+    "file": "review/Western_Meadowlark.svg"
+  },
+  {
+    "name": "Cedar Waxwing",
+    "latin": "Bombycilla cedrorum",
+    "parts": [
+      [
+        "Head and chest",
+        "Buff"
+      ],
+      [
+        "Mask",
+        "Black"
+      ],
+      [
+        "Wings",
+        "Gray"
+      ],
+      [
+        "Tail",
+        "Charcoal"
+      ],
+      [
+        "Belly and tail tip",
+        "Yellow"
+      ]
+    ],
+    "pal": {
+      "Buff": "dfaa75",
+      "Black": "1e1b19",
+      "Gray": "978d88",
+      "Charcoal": "605c5c",
+      "Yellow": "ffe36a"
+    },
+    "id": 23,
+    "svg": null,
+    "slug": "Cedar_Waxwing",
+    "spell": "WAXWING",
+    "q": "Which color did you use for this part? Belly and tail tip",
+    "ans": [
+      "Yellow",
+      "Buff",
+      "Black"
+    ],
+    "fact": "Field mark to remember · Belly and tail tip (yellow). Look for head and chest as a second clue.",
+    "extra": "Teal",
+    "rank": "Advanced",
+    "file": "review/Cedar_Waxwing.svg"
+  },
+  {
+    "name": "Northern Shoveler",
+    "latin": "Spatula clypeata",
+    "parts": [
+      [
+        "Head",
+        "Forest"
+      ],
+      [
+        "Bill and back",
+        "Black"
+      ],
+      [
+        "Chest and side",
+        "White"
+      ],
+      [
+        "Flank",
+        "Chestnut"
+      ]
+    ],
+    "pal": {
+      "Forest": "35492f",
+      "Black": "262526",
+      "White": "fffdfc",
+      "Chestnut": "984619"
+    },
+    "id": 6,
+    "svg": null,
+    "slug": "Northern_Shoveler",
+    "spell": "SHOVELER",
+    "q": "Which color did you use for this part? Head",
+    "ans": [
+      "Forest",
+      "Black",
+      "White"
+    ],
+    "fact": "Field mark to remember · Head (forest). Look for bill and back as a second clue.",
+    "extra": "Teal",
+    "rank": "Advanced",
+    "file": "review/Northern_Shoveler.svg"
+  },
+  {
+    "name": "American Wigeon",
+    "latin": "Mareca americana",
+    "parts": [
+      [
+        "Body",
+        "Rosewood"
+      ],
+      [
+        "Face",
+        "Sand"
+      ],
+      [
+        "Eye stripe",
+        "Green"
+      ],
+      [
+        "Crown and side",
+        "White"
+      ],
+      [
+        "Tail and wing",
+        "Black"
+      ]
+    ],
+    "pal": {
+      "Rosewood": "ad7765",
+      "Sand": "c6b69e",
+      "Green": "3f6334",
+      "White": "fff8eb",
+      "Black": "25211f"
+    },
+    "id": 18,
+    "svg": null,
+    "slug": "American_Wigeon",
+    "spell": "WIGEON",
+    "q": "Which color did you use for this part? Eye stripe",
+    "ans": [
+      "Green",
+      "Rosewood",
+      "Sand"
+    ],
+    "fact": "Field mark to remember · Eye stripe (green). Look for crown and side as a second clue.",
+    "extra": "Teal",
+    "rank": "Advanced",
+    "file": "review/American_Wigeon.svg"
+  },
+  {
+    "name": "California Quail",
+    "latin": "Callipepla californica",
+    "parts": [
+      [
+        "Face and plume",
+        "Black"
+      ],
+      [
+        "Chest",
+        "Slate"
+      ],
+      [
+        "Back",
+        "Brown"
+      ],
+      [
+        "Flanks",
+        "Rust"
+      ],
+      [
+        "Scaled belly",
+        "Buff"
+      ],
+      [
+        "Face stripes",
+        "White"
+      ]
+    ],
+    "pal": {
+      "Black": "211e1f",
+      "Slate": "7b8293",
+      "Brown": "826e63",
+      "Rust": "ac572a",
+      "Buff": "f7cd91",
+      "White": "fffdfa"
+    },
+    "id": 7,
+    "svg": null,
+    "slug": "California_Quail",
+    "spell": "QUAIL",
+    "q": "Which color did you use for this part? Flanks",
+    "ans": [
+      "Rust",
+      "Black",
+      "Slate"
+    ],
+    "fact": "Field mark to remember · Flanks (rust). Look for scaled belly as a second clue.",
+    "extra": "Teal",
+    "rank": "Advanced",
+    "file": "review/California_Quail.svg"
+  },
+  {
+    "name": "Wood Duck",
+    "latin": "Aix sponsa",
+    "parts": [
+      [
+        "Back and tail",
+        "Black"
+      ],
+      [
+        "Crest",
+        "Forest"
+      ],
+      [
+        "Breast",
+        "Burgundy"
+      ],
+      [
+        "Flank",
+        "Buff"
+      ],
+      [
+        "Face and stripes",
+        "White"
+      ],
+      [
+        "Bill",
+        "Red"
+      ]
+    ],
+    "pal": {
+      "Black": "202124",
+      "Forest": "16452e",
+      "Burgundy": "61292e",
+      "Buff": "dfb66e",
+      "White": "fffdfc",
+      "Red": "e42827"
+    },
+    "id": 24,
+    "svg": null,
+    "slug": "Wood_Duck",
+    "spell": "DUCK",
+    "q": "Which color did you use for this part? Breast",
+    "ans": [
+      "Burgundy",
+      "Black",
+      "Forest"
+    ],
+    "fact": "Field mark to remember · Breast (burgundy). Look for flank as a second clue.",
+    "extra": "Teal",
+    "rank": "Advanced",
+    "file": "review/Wood_Duck.svg"
+  },
+  {
+    "name": "American Robin",
+    "latin": "Turdus migratorius",
+    "parts": [
+      [
+        "Head",
+        "Black"
+      ],
+      [
+        "Back and wing",
+        "Gray"
+      ],
+      [
+        "Breast",
+        "Orange"
+      ],
+      [
+        "Eye and belly",
+        "White"
+      ],
+      [
+        "Bill",
+        "Gold"
+      ]
+    ],
+    "pal": {
+      "Black": "222123",
+      "Gray": "737070",
+      "Orange": "d87921",
+      "White": "fffdfa",
+      "Gold": "f3ac15"
+    },
+    "id": 41,
+    "svg": null,
+    "slug": "American_Robin",
+    "spell": "ROBIN",
+    "q": "Which color did you use for this part? Breast",
+    "ans": [
+      "Orange",
+      "Black",
+      "Gray"
+    ],
+    "fact": "Field mark to remember · Breast (orange). Look for eye and belly as a second clue.",
+    "extra": "Teal",
+    "rank": "Advanced",
+    "file": "review/American_Robin.svg"
+  },
+  {
+    "name": "Northern Pintail",
+    "latin": "Anas acuta",
+    "parts": [
+      [
+        "Head",
+        "Brown"
+      ],
+      [
+        "Neck and breast",
+        "White"
+      ],
+      [
+        "Body",
+        "Gray"
+      ],
+      [
+        "Wing",
+        "Charcoal"
+      ],
+      [
+        "Tail",
+        "Black"
+      ]
+    ],
+    "pal": {
+      "Brown": "74482d",
+      "White": "fffdfa",
+      "Gray": "d1ced1",
+      "Charcoal": "514f52",
+      "Black": "181719"
+    },
+    "id": 42,
+    "svg": null,
+    "slug": "Northern_Pintail",
+    "spell": "PINTAIL",
+    "q": "Which color did you use for this part? Head",
+    "ans": [
+      "Brown",
+      "White",
+      "Gray"
+    ],
+    "fact": "Field mark to remember · Head (brown). Look for neck and breast as a second clue.",
+    "extra": "Teal",
+    "rank": "Advanced",
+    "file": "review/Northern_Pintail.svg"
+  }
+]

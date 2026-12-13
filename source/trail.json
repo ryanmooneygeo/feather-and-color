@@ -1,0 +1,248 @@
+[
+  {
+    "name": "Black Phoebe",
+    "latin": "Sayornis nigricans",
+    "slug": "Black_Phoebe",
+    "rank": "Beginner",
+    "fact": "A pale belly stands out against the dark chest. Watch for a quick flight from a low perch to catch a flying insect.",
+    "q": "Which part is pale?",
+    "ans": [
+      "Belly",
+      "Head",
+      "Tail"
+    ],
+    "spell": "PHOEBE",
+    "extra": "",
+    "parts": [
+      [
+        "Head and body",
+        "Black"
+      ],
+      [
+        "Wing and tail",
+        "Charcoal"
+      ],
+      [
+        "Belly",
+        "Ivory"
+      ]
+    ],
+    "svg": null,
+    "file": "trail/Black_Phoebe.svg"
+  },
+  {
+    "name": "Western Tanager",
+    "latin": "Piranga ludoviciana",
+    "slug": "Western_Tanager",
+    "rank": "Easy",
+    "fact": "The breeding male has a red head and a yellow body. Look for two different wing bars, yellow above and white below.",
+    "q": "Which wing bar is white?",
+    "ans": [
+      "Lower",
+      "Upper",
+      "Both"
+    ],
+    "spell": "TANAGER",
+    "extra": "",
+    "parts": [
+      [
+        "Wing and tail",
+        "Black"
+      ],
+      [
+        "Breast and nape",
+        "Yellow"
+      ],
+      [
+        "Head",
+        "Red"
+      ],
+      [
+        "Upper wing bar",
+        "Yellow"
+      ],
+      [
+        "Lower wing bar",
+        "White"
+      ]
+    ],
+    "svg": null,
+    "file": "trail/Western_Tanager.svg"
+  },
+  {
+    "name": "Bullock’s Oriole",
+    "latin": "Icterus bullockii",
+    "slug": "Bullocks_Oriole",
+    "rank": "Easy",
+    "fact": "The male has a narrow black stripe through the eye. His orange face and large white wing patches help distinguish him from other orioles.",
+    "q": "What crosses the eye?",
+    "ans": [
+      "Black stripe",
+      "White stripe",
+      "Gold ring"
+    ],
+    "spell": "ORIOLE",
+    "extra": "",
+    "parts": [
+      [
+        "Wings and tail edge",
+        "Black"
+      ],
+      [
+        "Belly and tail",
+        "Gold"
+      ],
+      [
+        "Wing patches",
+        "White"
+      ],
+      [
+        "Face and breast",
+        "Orange"
+      ],
+      [
+        "Cap and throat",
+        "Black"
+      ]
+    ],
+    "svg": null,
+    "file": "trail/Bullocks_Oriole.svg"
+  },
+  {
+    "name": "Yellow-billed Magpie",
+    "latin": "Pica nuttalli",
+    "slug": "Yellow-billed_Magpie",
+    "rank": "Intermediate",
+    "fact": "The yellow bill matches the bare skin around the eye. The dark wings and long tail flash blue and green as the light changes.",
+    "q": "What matches the bill?",
+    "ans": [
+      "Skin around the eye",
+      "Wing",
+      "Tail"
+    ],
+    "spell": "MAGPIE",
+    "extra": "Orange",
+    "parts": [
+      [
+        "Tail",
+        "Teal"
+      ],
+      [
+        "Hood and back",
+        "Black"
+      ],
+      [
+        "Belly",
+        "White"
+      ],
+      [
+        "Wing",
+        "Navy"
+      ],
+      [
+        "Shoulder",
+        "White"
+      ],
+      [
+        "Bill and eye ring",
+        "Yellow"
+      ]
+    ],
+    "svg": null,
+    "file": "trail/Yellow-billed_Magpie.svg"
+  },
+  {
+    "name": "Bufflehead",
+    "latin": "Bucephala albeola",
+    "slug": "Bufflehead",
+    "rank": "Advanced",
+    "fact": "The male has a large white patch behind the eye. The rest of his head can shine green and purple as he turns.",
+    "q": "Where is the white head patch?",
+    "ans": [
+      "Behind the eye",
+      "Under the bill",
+      "On the forehead"
+    ],
+    "spell": "BUFFLEHEAD",
+    "extra": "Navy",
+    "parts": [
+      [
+        "Tail",
+        "Gray"
+      ],
+      [
+        "Breast and flanks",
+        "White"
+      ],
+      [
+        "Back and wings",
+        "Black"
+      ],
+      [
+        "Crown and nape",
+        "Black"
+      ],
+      [
+        "Throat",
+        "Plum"
+      ],
+      [
+        "Face",
+        "Teal"
+      ],
+      [
+        "White head patch",
+        "White"
+      ]
+    ],
+    "svg": null,
+    "file": "trail/Bufflehead.svg"
+  },
+  {
+    "name": "Anna’s Hummingbird",
+    "latin": "Calypte anna",
+    "slug": "Annas_Hummingbird",
+    "rank": "Ultra",
+    "fact": "The male’s crown and throat can flash rose pink. From another angle those same feathers can look nearly black.",
+    "q": "Which two areas flash pink?",
+    "ans": [
+      "Crown and throat",
+      "Back and tail",
+      "Wing and cheek"
+    ],
+    "spell": "HUMMINGBIRD",
+    "extra": "Teal",
+    "parts": [
+      [
+        "Tail",
+        "Umber"
+      ],
+      [
+        "Breast",
+        "Pearl"
+      ],
+      [
+        "Wing",
+        "Umber"
+      ],
+      [
+        "Back",
+        "Olive"
+      ],
+      [
+        "Cheek",
+        "Pearl"
+      ],
+      [
+        "Crown",
+        "Rose"
+      ],
+      [
+        "Gorget",
+        "Rose"
+      ]
+    ],
+    "svg": null,
+    "file": "trail/Annas_Hummingbird.svg"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "black-phoebe",
+    "name": "Black Phoebe",
+    "status": "Approved benchmark",
+    "svgStatus": "Verify",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "annas-hummingbird",
+    "name": "Anna’s Hummingbird",
+    "status": "Approved benchmark; Ultra candidate",
+    "svgStatus": "Verify",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "northern-pintail",
+    "name": "Northern Pintail",
+    "status": "Approved visual direction",
+    "svgStatus": "Verify",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "american-robin",
+    "name": "American Robin",
+    "status": "Existing candidate",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "bullocks-oriole",
+    "name": "Bullock’s Oriole",
+    "status": "Existing candidate",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "northern-gannet",
+    "name": "Northern Gannet",
+    "status": "Existing candidate",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "spotted-towhee",
+    "name": "Spotted Towhee",
+    "status": "Candidate",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "red-breasted-nuthatch",
+    "name": "Red-breasted Nuthatch",
+    "status": "Candidate",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "northern-shoveler",
+    "name": "Northern Shoveler",
+    "status": "Candidate",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "american-wigeon",
+    "name": "American Wigeon",
+    "status": "Candidate",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "american-goldfinch",
+    "name": "American Goldfinch",
+    "status": "Proposed",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "northern-cardinal",
+    "name": "Northern Cardinal",
+    "status": "Proposed",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "stellers-jay",
+    "name": "Steller’s Jay",
+    "status": "Proposed",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "western-bluebird",
+    "name": "Western Bluebird",
+    "status": "Proposed",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "cedar-waxwing",
+    "name": "Cedar Waxwing",
+    "status": "Proposed",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "acorn-woodpecker",
+    "name": "Acorn Woodpecker",
+    "status": "Proposed",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "red-winged-blackbird",
+    "name": "Red-winged Blackbird",
+    "status": "Proposed",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "belted-kingfisher",
+    "name": "Belted Kingfisher",
+    "status": "Proposed",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "wood-duck",
+    "name": "Wood Duck",
+    "status": "Proposed",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  },
+  {
+    "id": "california-quail",
+    "name": "California Quail",
+    "status": "Proposed",
+    "svgStatus": "Pending",
+    "asset": null,
+    "audio": null,
+    "facts": [],
+    "palette": [],
+    "regions": {}
+  }
+]

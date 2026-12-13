@@ -1,0 +1,123 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#16473e"><meta name="apple-mobile-web-app-capable" content="yes"><title>Feather &amp; Color · Field book</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3e9;color:#153f38;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation;min-height:45px;padding:9px 14px;border-radius:14px;border:1px solid #cbd9cf;background:white;font-weight:600}button:active{transform:scale(.97)}button:disabled{opacity:.48;cursor:default}button:focus-visible,input:focus{outline:3px solid #dc9617;outline-offset:2px}header{background:#16473e;color:white;padding-top:env(safe-area-inset-top)}.bar,main{width:min(1160px,96%);margin:auto}.bar,.row,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.line{justify-content:space-between}.bar{padding:12px 0}.brand{font: bold 25px Georgia;display:flex;align-items:center;gap:8px;margin-right:auto}.bar button{background:#27594f;color:white;border-color:#477369}.bar strong{color:#ffda83}main{padding:14px 0 25px}.track{height:7px;background:#dce3d6;overflow:hidden;border-radius:12px;margin:6px 0 14px}.track div{background:#da9433;height:100%;border-radius:10px;transition:width .3s}small,.small{font-size:13px}nav{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:16px}nav button{position:relative;display:grid;place-items:center;align-content:start;padding:5px 3px 8px;font-size:13px;line-height:1.2;background:#fffefa}nav svg{width:100%;height:64px;display:block}nav b{position:absolute;left:8px;top:6px;font-size:12px}nav span{position:absolute;right:6px;top:6px;color:#985d07}nav button[aria-current=true]{box-shadow:inset 0 0 0 2px #177661;background:#e1f2e9;border-color:#177661}nav button.lock svg{filter:grayscale(1);opacity:.55}article{display:grid;grid-template-columns:1.24fr 1fr;gap:16px;align-items:start}.paper,aside,.panel{background:#fff;border-radius:22px;border:1px solid #dce2d8;padding:18px}.paper{text-align:center;position:relative}h1,h2,h3,p{margin:0}h1,h2{font: bold 30px/1.15 Georgia}h3{font-size:17px}.tag{font-size:11px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:#437060}.sub{font:italic 16px Georgia;color:#61776c;margin-top:3px}.paper .line{text-align:left}#canvas{position:relative;margin:4px auto;width:100%;height:clamp(310px,48vh,510px)}#canvas svg{height:100%;width:100%;display:block;touch-action:manipulation}svg *{pointer-events:none}#canvas [data-i]{pointer-events:visiblePainted;cursor:pointer}#canvas [data-i].wrong{stroke:#cb4830;stroke-width:3;stroke-dasharray:5 3}.hot{background:#16604e;color:white;border-color:#16604e}.gold{background:#ffd77a;border-color:#f7c554;color:#343b28}.pills{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}.pills button,.parts button{display:flex;align-items:center;gap:8px;font-size:14px;padding:8px 10px;text-align:left}.pills button[aria-pressed=true]{background:#e5f4ed;border-color:#16604e;box-shadow:inset 0 0 0 2px #16604e}.sw{background:var(--c);display:inline-block;border-radius:50%;width:27px;height:27px;flex:none;border:1px solid #0003}.parts{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:10px 0}.parts .sw{width:19px;height:19px}.parts button{background:#fafbf8;min-height:46px}.parts .retry{border-color:#bc492f;color:#943720}#msg{min-height:42px;display:flex;align-items:center;font-size:14px;font-weight:600}.wide{width:100%;font-size:17px;min-height:50px}.panel{max-height:90vh;overflow:auto;width:min(510px,95vw);position:relative;box-shadow:0 20px 90px #001c1944}.shade{display:none;position:fixed;inset:0;background:#0c292999;z-index:10;align-items:center;justify-content:center}.shade.show{display:flex}.panel p,.panel h3,.panel .row,.panel .wide{margin-top:12px}.panel a{color:#16604e}.panel svg{max-height:37vh;width:100%;display:block}.panel .mini{height:130px}.panel .entry{width:100%;display:flex;align-items:center;gap:14px;margin-top:8px;text-align:left}.entry svg{width:76px;height:64px}.stars{color:#ad6700;letter-spacing:3px;font-size:22px}.panel input{border:1px solid #93a9a1;padding:12px;width:100%;border-radius:10px;margin-top:9px}.panel .row button{flex:auto}.toast{color:#995d00;font-weight:bold}footer{font-size:13px;text-align:center;padding:15px 0;color:#47645d}#burst{position:fixed;inset:0;pointer-events:none;z-index:20;overflow:hidden}#burst i{position:absolute;top:-48px;width:13px;height:43px;border-radius:100% 0;background:#e4a12c;animation:fall 2.2s ease-in both}@keyframes fall{to{transform:translate(65px,110vh) rotate(520deg);opacity:.15}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:950px){article{grid-template-columns:1.04fr 1fr;gap:10px}.paper,aside{padding:13px}.bar{gap:7px}.brand{font-size:21px}nav button{font-size:12px}.parts button{font-size:13px;padding:6px}.bar button{padding:8px}h1{font-size:25px}.pills{gap:5px}.pills button{padding:6px 8px}.sw{width:23px;height:23px}}
+@media(min-width:701px) and (max-height:850px){#canvas{height:40vh;min-height:270px}nav svg{height:48px}main{padding-top:8px}.bar{padding:7px 0}nav{margin-bottom:10px}.track{margin-bottom:8px}.paper,aside{padding:12px}.pills{margin:6px 0 12px}}
+@media(max-width:700px){article{display:block}aside{margin-top:10px}.bar{font-size:13px}.brand{width:100%;justify-content:center}.bar{justify-content:center}nav{display:flex;overflow-x:auto;padding-bottom:4px}nav button{flex:0 0 115px}nav svg{height:48px}#canvas{height:35vh;min-height:235px}.bar button{min-height:42px}main{padding-top:8px}.paper{padding:10px}h1{font-size:22px}.paper .line{gap:4px}.line small{font-size:12px}}
+.modes{margin-bottom:9px}.modes button,select{font-size:14px;padding:8px 12px;min-height:44px}select{border:1px solid #c0ccbf;background:white;border-radius:12px;color:inherit;max-width:100%}nav.laboratory{display:flex;overflow:auto;scroll-snap-type:x proximity;padding-bottom:4px}nav.laboratory button{flex:0 0 138px;scroll-snap-align:start}.panel .entry svg{flex:none}.panel .line{flex-wrap:nowrap}.panel .line h2{font-size:24px}#canvas [data-i].wrong{stroke-width:2}#canvas svg{max-width:100%}@media(max-width:700px){.modes{gap:4px}.modes select{width:100%}.modes button{padding:6px 10px}.modes .row{width:100%}.modes button{flex:1}}@media(min-width:701px) and (max-height:820px){nav svg{height:39px}.track{margin-bottom:6px}nav button{padding:3px;font-size:12px}.pills button{padding:6px;font-size:13px}.parts button{padding:6px;font-size:13px}.parts{margin-bottom:3px}#msg{min-height:34px}}
+</style></head><body>
+<header><div class=bar><div class=brand><svg width="28" height="36" viewBox="0 0 30 40"><path fill="#ffd47a" d="M4 34Q-1 10 28 1Q30 14 23 19L16 20L21 22Q16 31 4 34"/><path stroke="#16473e" stroke-width="2" d="M4 35L22 10"/></svg>Feather &amp; Color</div><strong id=xp></strong><button id=score></button><button id=book></button><button id=help>How to play</button></div></header>
+<main><div class="line modes"><div class=row><button id=mainset onclick="switchSet(false)">Field trail · 6</button><button id=labset onclick="switchSet(true)">SVG review · 26</button></div><select id=picker aria-label="Jump to bird" onchange="choose(+this.value)"></select></div><div class=line><small id=goal></small><small id=boost></small></div><div class=track><div id=meter></div></div><nav aria-label="Birds by difficulty"></nav>
+<article><div class=paper><div class=line><div><div id=rank class=tag></div><h1></h1><div class=sub></div></div><button id=peek>Peek</button></div><div id=canvas></div><div class=line><small id=count></small><div class=row><button id=undo>Undo</button><button id=reset>Clear</button></div></div></div>
+<aside><h3>1 &nbsp; Choose a color</h3><div class=pills></div><h3>2 &nbsp; Tap the bird or a part below</h3><div class=parts></div><div id=msg role=status></div><button id=check class="wide hot">Check my bird</button></aside></article>
+<footer id=saved></footer></main><div class=shade><section class=panel role=dialog aria-modal=true aria-label="Field book"></section></div><div id=burst></div>
+<noscript>Open this game in a browser with JavaScript enabled.</noscript>
+<script>
+const lab=location.hash==='#review',trail=__TRAIL__,drafts=__REVIEW__,birds=lab?drafts:trail,colors={"Black": "242326", "White": "fffdfa", "Red": "f52b20", "Yellow": "ffda0b", "Navy": "183f63", "Teal": "075957", "Plum": "502145", "Pearl": "dbd4cd", "Olive": "90a033", "Rose": "e80070", "Umber": "69564a", "Orange": "ff600b", "Gray": "bbbec2", "Gold": "ffa309", "Charcoal": "3c393a", "Ivory": "f2f2f0"}
+function switchSet(v){if(v===lab)return;location.hash=v?'review':'trail';location.reload()}
+window.addEventListener('hashchange',()=>{if((location.hash==='#review')!==lab)location.reload()})
+document.querySelector('#picker').innerHTML=birds.map((b,i)=>'<option value="'+i+'">'+(i+1)+' · '+b.name+' · '+b.rank+'</option>').join('')
+document.querySelector(lab?'#labset':'#mainset').className='hot'
+document.querySelector('nav').classList.toggle('laboratory',lab)
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s)),key=lab?'feather-color-v2-drafts-01':'feather-color-v2-fieldbook-01'
+let state={version:1,k:0,sound:false,records:birds.map(()=>({paint:[],xp:0}))},hist=[],color='',last,storage=true
+try{const x=JSON.parse(localStorage.getItem(key));if(x&&x.version===1&&x.records.length===birds.length)state=x}catch(e){storage=false}
+const rec=()=>state.records[state.k],bird=()=>birds[state.k],total=()=>state.records.reduce((a,b)=>a+b.xp,0),done=()=>state.records.filter(r=>r.done).length,mult=n=>n>=10?1.5:n>=5?1.25:n>=3?1.1:1,locked=i=>!lab&&i===5&&total()<500,correct=(i)=>rec().paint[i]===bird().parts[i][1],sw=c=>'<i class=sw style="--c:#'+((bird().pal||{})[c]||colors[c]||'ebece7')+'"></i>'
+function save(){
+ try{localStorage.setItem(key,JSON.stringify(state));storage=true}catch(e){storage=false}
+ $('#saved').textContent=storage?'Progress saved in this browser on this device.':'Storage unavailable. Keep this tab open to retain progress.'
+}
+let audio
+function ping(hz=550){
+ if(!state.sound)return
+ try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();audio.resume();let o=audio.createOscillator(),g=audio.createGain();o.frequency.value=hz;o.connect(g);g.connect(audio.destination);g.gain.value=.07;g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.23);o.start();o.stop(audio.currentTime+.25)}catch(e){}
+}
+function celebrate(){
+ ping(784);setTimeout(()=>ping(988),140);setTimeout(()=>ping(1175),280)
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return
+ $('#burst').innerHTML=Array.from({length:27},(_,i)=>'<i style="left:'+Math.random()*97+'%;animation-delay:'+Math.random()*.65+'s;background:'+['#ffcb53','#6cbea1','#f48761'][i%3]+'"></i>').join('')
+ setTimeout(()=>$('#burst').innerHTML='',3100)
+}
+function modal(title,html){
+ if(!$('.shade').classList.contains('show'))last=document.activeElement
+ $('.panel').innerHTML='<div class=line><h2>'+title+'</h2><button onclick="dismiss()">Close</button></div>'+html
+ $('.shade').classList.add('show');$('.panel').scrollTop=0;$('.panel button').focus()
+}
+function dismiss(){$('.shade').classList.remove('show');if(last&&last.isConnected)last.focus()}
+$('.shade').onclick=e=>{if(e.target===$('.shade'))dismiss()}
+document.onkeydown=e=>{if(!$('.shade').classList.contains('show'))return
+ if(e.key==='Escape')dismiss()
+ if(e.key==='Tab'){let a=all('.panel button,.panel a,.panel input'),n=a.indexOf(document.activeElement);if((n===0&&e.shiftKey)||(n===a.length-1&&!e.shiftKey)){e.preventDefault();a[e.shiftKey?a.length-1:0].focus()}}}
+function header(){
+ let x=total(),n=done()
+ $('#xp').textContent=x+' XP';$('#score').textContent='×'+mult(n)+' streak';$('#book').textContent='Field book '+n+'/'+birds.length
+ $('#goal').textContent=lab?'Drafts · Separate XP · '+n+' of '+birds.length+' reviewed':x<500?x+' / 500 XP to unlock Anna’s Hummingbird':'Ultra unlocked · Anna’s Hummingbird'
+ $('#meter').style.width=lab?n/birds.length*100:Math.min(x/5,100)+'%'
+ $('#boost').textContent=n===birds.length?'All collected':'Next new bird ×'+mult(n+1)
+ $('nav').innerHTML=birds.map((b,i)=>'<button aria-current="'+(state.k===i)+'" class="'+(locked(i)?'lock':'')+'" onclick="choose('+i+')"><b>'+(i+1)+'</b><span>'+(state.records[i].done?'★':locked(i)?'500 XP':'')+'</span>'+(state.records[i].done?b.svg:b.svg.replace(/<path [^>]*data-i=[^>]*>/g,p=>p.replace(/fill="[^"]*"/,'fill="#dee8df"')))+b.name+'</button>').join('')
+}
+function choose(i){
+ $('#picker').value=state.k;if(locked(i)){modal('Ultra bird','<p>Earn '+(500-total())+' more XP to unlock Anna’s Hummingbird. Finish a new bird or try a bonus in your field book.</p>');return}
+ dismiss();state.k=i;$('#picker').value=i;hist=[];let b=bird(),r=rec();header()
+ $('h1').textContent=b.name;$('.sub').textContent=b.latin;$('#rank').textContent='Bird '+(i+1)+' / '+birds.length+' · '+b.rank+(r.done?' · ★★★':'')
+ $('#canvas').innerHTML=b.svg
+ let palette=[...new Set(b.parts.map(p=>p[1]).concat(b.extra?[b.extra]:[]))].sort()
+ $('.pills').innerHTML=palette.map(c=>'<button data-c="'+c+'" onclick="selectColor(this.dataset.c)">'+sw(c)+c+'</button>').join('')
+ $('.parts').innerHTML=b.parts.map((p,j)=>'<button onclick="paint('+j+')"></button>').join('')
+ selectColor(palette[0]);refresh(r.done&&!r.replay?'Collected! Open the discovery card for bonuses.':!b.extra?'Every color here belongs on this bird.':'One extra color is hiding in the palette.')
+ if(lab||innerWidth<701)$('nav').scrollLeft=Math.max(0,i*(lab?146:123)-120)
+}
+function selectColor(c){color=c;all('.pills button').forEach(e=>e.setAttribute('aria-pressed',e.dataset.c===c))}
+function refresh(msg='',miss=[]){
+ let r=rec(),p=r.paint,b=bird(),complete=r.done&&!r.replay
+ all('#canvas [data-i]').forEach(e=>{let j=+e.dataset.i;e.setAttribute('fill',p[j]?'#'+((b.pal||{})[p[j]]||colors[p[j]]):'#e0e7e3');e.classList.toggle('wrong',miss.includes(j))})
+ all('.parts button').forEach((e,j)=>{let label=b.parts[j][0];e.innerHTML=sw(p[j])+(miss.includes(j)?'↻ ':p[j]?'✓ ':'')+label;e.classList.toggle('retry',miss.includes(j));e.setAttribute('aria-label',label+', '+(p[j]||'unpainted'));e.disabled=complete})
+ $('#msg').textContent=msg;$('#count').textContent=p.filter(Boolean).length+' / '+b.parts.length+' painted'
+ $('#undo').disabled=!hist.length||complete;$('#reset').textContent=complete?'Replay':'Clear'
+ $('#check').textContent=complete?'Discovery card':'Check my bird';save()
+}
+function paint(j){
+ let r=rec();if(r.done&&!r.replay)return
+ if(r.paint[j]!==color){hist.push(r.paint.slice());r.paint[j]=color;ping(440+35*j)}
+ refresh(bird().parts[j][0]+' · '+color)
+}
+$('#canvas').onclick=e=>{if(e.target.hasAttribute('data-i'))paint(+e.target.dataset.i)}
+$('#undo').onclick=()=>{if(hist.length){rec().paint=hist.pop();refresh('Undone')}}
+$('#reset').onclick=()=>{let r=rec();if(r.done&&!r.replay){hist=[];r.replay=true}else hist.push(r.paint.slice());r.paint=[];refresh(r.done?'Practice round · Your XP is safe.':'Canvas cleared. Undo restores it.')}
+$('#peek').onclick=()=>{let r=rec();r.peek=true;save();modal(bird().name,bird().svg+'<p>'+bird().parts.map(([label,c])=>label+' · '+c).join('<br>')+'</p><button class="wide hot" onclick="dismiss()">Back to coloring</button>')}
+function check(){
+ let r=rec(),b=bird()
+ if(r.done&&!r.replay){card(state.k);return}
+ let missing=b.parts.filter((_,j)=>!r.paint[j])
+ if(missing.length){refresh('Still to paint · '+missing.map(p=>p[0]).join(', '));return}
+ let wrong=b.parts.map((_,j)=>j).filter(j=>!correct(j))
+ if(wrong.length){r.tried=true;refresh('Try again on '+wrong.length+' marked '+(wrong.length===1?'part.':'parts.')+' Peek anytime.',wrong);return}
+ let note='Practice complete · XP already collected',before=total()
+ if(!r.done){
+  let m=mult(done()+1),base=100+(r.tried?0:25)+(r.peek?0:25)
+  r.xp=Math.round(base*m);r.done=true;r.rate=m
+  note='+'+r.xp+' XP · '+base+' × '+m+(r.tried?'':' · First check')+(r.peek?'':' · No peek')
+  if(!lab&&before<500&&total()>=500)note+=' · Ultra unlocked!'
+ }
+ r.replay=false;choose(state.k);card(state.k,note);celebrate()
+}
+$('#check').onclick=check
+function nextBird(i){for(let n=1;n<=birds.length;n++){let j=(i+n)%birds.length;if(!state.records[j].done&&!locked(j)){choose(j);return}}book()}
+function book(){modal('Field book','<p>'+done()+' of '+birds.length+' collected · '+total()+' XP</p>'+birds.map((b,i)=>{let r=state.records[i];return '<button class=entry onclick="'+(r.done?'card':'choose')+'('+i+')">'+(r.done?b.svg:b.svg.replace(/<path [^>]*data-i=[^>]*>/g,p=>p.replace(/fill="[^"]*"/,'fill="#dee8df"')))+'<span>'+b.name+'<br><small>'+(r.done?'★★★ · '+r.xp+' XP · '+(+!!r.quiz + +!!r.word)+'/2 bonuses':locked(i)?'Unlock at 500 XP':b.rank+' · Play')+'</small></span></button>'}).join(''))}
+function card(i,note=''){
+ let r=state.records[i],b=birds[i]
+ modal(b.name,'<div class=stars>★★★</div><div class=toast role=status>'+note+'</div><div class=mini>'+b.svg.replace('<svg ','<svg class="mini" ')+'</div><i>'+b.latin+'</i><p>'+b.fact+'</p><a target=_blank rel=noopener href="https://www.allaboutbirds.org/guide/'+b.slug+'/id">Cornell Lab field guide ↗</a><h3>'+r.xp+' XP earned · Optional bonuses</h3><div class=row>'+(r.quiz?'✓ Trivia':'<button onclick="quiz('+i+')">Trivia +25</button>')+(r.word?'✓ Spelling':'<button onclick="spell('+i+')">Spelling +25</button>')+'</div><button class="wide hot" onclick="nextBird('+i+')">'+(done()===birds.length?'View collection':'Next bird →')+'</button><button class=wide onclick="choose('+i+')">Return to bird</button>')
+}
+function bonus(i,k){let r=state.records[i];if(!r.done||r[k])return;let x=total();r[k]=true;r.xp+=25;save();header();ping(880);card(i,'+25 XP'+(!lab&&x<500&&total()>=500?' · Ultra unlocked!':''))}
+function quiz(i){let b=birds[i];modal('Field quiz','<p>'+b.q+'</p>'+[0,1,2].map(n=>(n+i+1)%3).map(j=>'<button class=wide onclick="'+(j===0?'bonus('+i+',\'quiz\')':'retry()')+'">'+b.ans[j]+'</button>').join('')+'<p id=retry role=status></p><button class=wide onclick="card('+i+')">Back to card</button>')}
+function retry(){$('#retry').textContent='Try again. Your points are safe.'}
+function spell(i){
+ let word=birds[i].spell
+ modal('Spelling','<p>Type the complete word.</p><h3>'+word.split('').map((c,j)=>j%2?'_':c).join(' ')+'</h3><form><input aria-label="Spell the bird name" autocomplete=off spellcheck=false autocorrect=off><button class="wide hot">Check spelling</button></form><p id=retry role=status></p><div class=row><button onclick="hint('+i+')">Hint</button><button onclick="card('+i+')">Back to card</button></div>')
+ $('.panel form').onsubmit=e=>{e.preventDefault();if($('.panel input').value.trim().toUpperCase()===word)bonus(i,'word');else retry()}
+}
+function hint(i){$('#retry').textContent=birds[i].spell}
+function help(){modal('How to play','<p>Pick a color, then tap a part of the bird or its labeled button. Matching feathers can fill together. Start on the left for the easiest round.</p><p>Check when every part is painted. Correct any misses for three stars. You have unlimited tries.</p><h3>Earn XP once per bird</h3><p>100 for finishing, 25 for a correct first full check and 25 for finishing without Peek. Peeking only affects that last bonus.</p><p>Each new bird builds your streak. Bird 3 earns ×1.1, bird 5 earns ×1.25. Coloring XP rounds to whole points. Replays never break the streak.</p><p>Spelling and trivia each add 25 XP. Return to your field book to try them anytime. The field trail unlocks Anna’s Hummingbird at 500 XP. SVG review has a separate score and earns ×1.5 starting with bird 10. Switch sets at the top of the page.</p><button class=wide onclick="state.sound=!state.sound;save();ping();help()">Sound effects · '+(state.sound?'On':'Off')+'</button>')}
+$('#help').onclick=$('#score').onclick=help;$('#book').onclick=book
+choose(state.k)
+</script></body></html>
